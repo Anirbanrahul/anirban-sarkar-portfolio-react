@@ -502,3 +502,27 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 640px) {
+  .v3-root {
+    overflow-x: hidden;
+  }
+  .v3-topbar {
+    padding: 10px 16px;
+  }
+  .v3-shell {
+    padding: 16px 16px 48px;
+  }
+  .v3-window-head {
+    flex-wrap: wrap;
+  }
+  .v3-search-input {
+    width: 100%;
+  }
+  .v3-window-body {
+    padding: 18px;
+  }
+  .v3-contact-btn {
+    word-break: break-word;
+  }
+}

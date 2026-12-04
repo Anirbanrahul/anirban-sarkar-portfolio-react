@@ -129,3 +129,10 @@
 @media (max-width: 860px) {
   .v6-grid { grid-template-columns: 1fr; }
 }
+
+@media (max-width: 640px) {
+  .v6-root { overflow-x: hidden; }
+  .v6-container { padding: 20px 16px 56px; gap: 20px; }
+  .v6-hero, .v6-card { padding: 20px; }
+  .v6-btn { width: 100%; justify-content: center; word-break: break-word; }
+}

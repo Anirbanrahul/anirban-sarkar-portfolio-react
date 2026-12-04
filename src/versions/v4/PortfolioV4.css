@@ -385,3 +385,31 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 640px) {
+  .v4-root {
+    overflow-x: hidden;
+  }
+  .v4-header-wrap {
+    padding: 0 12px;
+  }
+  .v4-header {
+    padding: 8px 12px 8px 16px;
+  }
+  .v4-brand-tag {
+    display: none;
+  }
+  .v4-container {
+    padding: 0 16px;
+  }
+  .v4-main {
+    padding: 40px 0 64px;
+    gap: 48px;
+  }
+  .v4-card {
+    padding: 20px;
+  }
+  .v4-contact-card {
+    word-break: break-word;
+  }
+}

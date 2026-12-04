@@ -182,3 +182,10 @@
   .v5-rail { position: static; }
   .v5-stats { grid-template-columns: repeat(2, 1fr); }
 }
+
+@media (max-width: 640px) {
+  .v5-root { overflow-x: hidden; }
+  .v5-layout { padding: 20px 16px 48px; gap: 20px; }
+  .v5-rail, .v5-card { padding: 20px; }
+  .v5-rail-btn { word-break: break-word; }
+}
