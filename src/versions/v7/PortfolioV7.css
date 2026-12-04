@@ -1,0 +1,130 @@
+.v7-root {
+  --v7-bg: #f9f6f0;
+  --v7-ink: #1a1a1a;
+  --v7-muted: #57534e;
+  --v7-teal: #0f766e;
+  --v7-border: #d6d3cd;
+  min-height: 100vh;
+  background: var(--v7-bg);
+  color: var(--v7-ink);
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+.v7-root *, .v7-root *::before, .v7-root *::after { box-sizing: border-box; }
+
+.v7-wrap {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.v7-masthead {
+  border-top: 4px solid var(--v7-ink);
+  border-bottom: 2px solid var(--v7-ink);
+  padding: 24px 0;
+  margin-bottom: 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.v7-title {
+  font-family: 'Space Grotesk', serif;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-weight: 700;
+  margin: 0;
+  line-height: 1;
+}
+
+.v7-subtitle {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  color: var(--v7-teal);
+  margin-top: 8px;
+}
+
+.v7-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.v7-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid var(--v7-ink);
+  color: var(--v7-ink);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+  background: transparent;
+}
+
+.v7-btn.solid {
+  background: var(--v7-teal);
+  border-color: var(--v7-teal);
+  color: #fff;
+}
+
+.v7-cols {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 36px;
+  border-bottom: 1px solid var(--v7-border);
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+}
+
+.v7-h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.35rem;
+  border-bottom: 1px solid var(--v7-ink);
+  padding-bottom: 8px;
+  margin: 0 0 18px;
+}
+
+.v7-job {
+  margin-bottom: 24px;
+}
+
+.v7-job h3 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+
+.v7-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--v7-teal);
+  margin-bottom: 10px;
+}
+
+.v7-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.v7-tag {
+  font-size: 0.76rem;
+  padding: 3px 9px;
+  border: 1px solid var(--v7-border);
+  background: #fff;
+}
+
+.v7-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--v7-muted);
+  font-size: 0.93rem;
+}
+
+@media (max-width: 820px) {
+  .v7-cols { grid-template-columns: 1fr; }
+}
